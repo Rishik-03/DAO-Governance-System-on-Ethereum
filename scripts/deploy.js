@@ -1,7 +1,6 @@
 const fs = require("fs");
 const path = require("path");
 const hre = require("hardhat");
-
 async function main() {
   const { ethers, network, artifacts } = hre;
   const [deployer] = await ethers.getSigners();
