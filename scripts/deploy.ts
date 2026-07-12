@@ -1,5 +1,4 @@
 import { ethers } from "hardhat";
-
 async function main() {
   const signers = await ethers.getSigners();
   const [deployer, alice, bob, carol] = signers;
